@@ -4,18 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Aurivida | Marketing de resposta direta para experts</title>
-<meta name="description" content="A Aurivida opera a venda perpétua de experts: oferta, VSL, tráfego pago, funis, tecnologia de entrega e dados. AURIVIDA LTDA, CNPJ 64.034.521/0001-42.">
-<meta name="theme-color" content="#0f0e0c">
+<meta name="description" content="A Aurivida opera a venda perpétua de experts no Brasil e no Canadá: oferta, VSL, tráfego pago, funis, tecnologia de entrega e dados. Comandada por Robério Júnior. AURIVIDA LTDA, CNPJ 64.034.521/0001-42.">
+<meta name="theme-color" content="#0b0a09">
 <link rel="canonical" href="https://aurivida.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aurivida | Marketing de resposta direta para experts">
-<meta property="og:description" content="Operamos a venda de experts todos os dias, sem depender de lançamento.">
+<meta property="og:description" content="Operamos a venda de experts todos os dias, da concepção do funil à operação completa.">
 <meta property="og:url" content="https://aurivida.com.br/">
+<meta property="og:image" content="https://aurivida.com.br/img/hero.webp">
 <meta property="og:locale" content="pt_BR">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="img/hero.webp">
 <link rel="stylesheet" href="style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script type="application/ld+json">
@@ -29,6 +31,7 @@
   "email": "contato@aurivida.com.br",
   "telephone": "+55 73 99181-7179",
   "foundingDate": "2025-12-08",
+  "founder": { "@type": "Person", "name": "Robério Júnior", "jobTitle": "Fundador" },
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "Praça José Marcelino, 14, Sala 1001",
@@ -42,17 +45,17 @@
 </head>
 <body>
 
-<header class="nav">
+<header class="nav" id="nav">
   <div class="wrap nav__in">
     <a class="logo" href="#topo" aria-label="Aurivida, início">
       <svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="14.5" fill="none" stroke="currentColor" stroke-width="2.4"/><circle cx="16" cy="16" r="5.5" fill="currentColor"/></svg>
       <span>Aurivida</span>
     </a>
     <nav class="nav__links" aria-label="Seções">
-      <a href="#numeros">Números</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#quem-comanda">Quem comanda</a>
+      <a href="#escritorio">Escritório</a>
       <a href="#capacidades">O que fazemos</a>
-      <a href="#mercados">Mercados</a>
-      <a href="#metodo">Método</a>
     </nav>
     <a class="btn btn--accent btn--sm" href="https://wa.me/5573991817179" target="_blank" rel="noopener">Fale com a gente</a>
   </div>
@@ -60,92 +63,167 @@
 
 <main id="topo">
 
+  <!-- abertura com vídeo -->
   <section class="hero">
-    <div class="wrap">
-      <h1 class="reveal">Operamos a venda de experts. <span>Todos os dias, sem depender de lançamento.</span></h1>
-      <div class="hero__meta reveal">
-        <p class="eyebrow">Marketing de resposta direta<br>Ilhéus, Bahia</p>
-        <p class="hero__lede">Somos a operação por trás do funil: oferta, VSL, tráfego pago, páginas, tecnologia de entrega e dados. A expert cuida do conteúdo e da comunidade. O resto é com a gente.</p>
-        <div class="hero__actions">
-          <a class="btn btn--accent" href="https://wa.me/5573991817179" target="_blank" rel="noopener">Fale com a gente
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-          </a>
-          <a class="link" href="#metodo">Como trabalhamos</a>
+    <div class="hero__media" aria-hidden="true">
+      <video id="heroVideo" autoplay muted loop playsinline preload="metadata" poster="img/hero.webp">
+        <source src="img/hero.mp4" type="video/mp4">
+      </video>
+    </div>
+    <div class="wrap hero__content">
+      <p class="kicker reveal">Marketing de resposta direta</p>
+      <h1 class="reveal">Operamos a venda de experts. <span class="gold">Todos os dias.</span></h1>
+      <p class="hero__lede reveal">Da concepção do funil à operação completa: oferta, VSL, tráfego pago, checkout, entrega e dados. Experts no Brasil e no Canadá.</p>
+      <div class="hero__actions reveal">
+        <a class="btn btn--accent" href="https://wa.me/5573991817179" target="_blank" rel="noopener">Fale com a gente
+          <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#resultados">Ver resultados</a>
+      </div>
+    </div>
+    <span class="scroll-cue" aria-hidden="true"></span>
+  </section>
+
+  <!-- o funil como um player: avança conforme a rolagem -->
+  <section class="player" id="player" aria-label="Como uma venda acontece">
+    <div class="player__stick">
+      <div class="wrap player__grid">
+        <div class="player__copy">
+          <p class="kicker">Como uma venda acontece</p>
+          <h2>Cada venda é um vídeo que alguém assistiu até o fim.</h2>
+          <ol class="player__steps" id="steps">
+            <li class="on"><b>01</b><div><strong>Anúncio</strong><span>Criativos testados em lote param a rolagem da pessoa certa.</span></div></li>
+            <li><b>02</b><div><strong>VSL</strong><span>Um roteiro de vendas que segura a atenção até a oferta.</span></div></li>
+            <li><b>03</b><div><strong>Checkout</strong><span>Página, bump e upsell pensados para não perder a venda.</span></div></li>
+            <li><b>04</b><div><strong>Escala</strong><span>Com o custo por venda de pé, o orçamento sobe.</span></div></li>
+          </ol>
+        </div>
+        <div class="screen" aria-hidden="true">
+          <div class="screen__scene on"><img src="img/cap-trafego.webp" alt=""></div>
+          <div class="screen__scene"><img src="img/cap-vsl.webp" alt=""></div>
+          <div class="screen__scene"><img src="img/cap-funil.webp" alt=""></div>
+          <div class="screen__scene"><img src="img/cap-dados.webp" alt=""></div>
+          <div class="screen__toast" id="toast"><i></i>Venda aprovada</div>
+          <div class="screen__bar">
+            <svg class="screen__play" viewBox="0 0 16 16" fill="currentColor"><path d="M4 2.5v11l9-5.5z"/></svg>
+            <span id="tempo">00:00</span>
+            <div class="screen__track"><span class="screen__fill" id="fill"></span></div>
+            <span>12:47</span>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section id="numeros" class="band" aria-label="Números da operação">
+  <!-- marcos -->
+  <section class="records" id="resultados">
     <div class="wrap">
-      <div class="band__head"><span>Números da operação</span><span>Atualizado em dezembro de 2026</span></div>
-      <dl class="stats">
-        <div class="stat reveal"><dt>clientes nos programas que operamos</dt><dd>80 mil+</dd></div>
-        <div class="stat reveal"><dt>de audiência somada nas marcas sob gestão</dt><dd>850 mil+</dd></div>
-        <div class="stat reveal"><dt>experts e marcas em operação contínua</dt><dd>5</dd></div>
-        <div class="stat reveal"><dt>países com clientes atendidos</dt><dd>9</dd></div>
-      </dl>
+      <div class="records__grid">
+        <div>
+          <p class="kicker reveal">Resultados</p>
+          <h2 class="reveal">Marcos que poucos funis alcançam.</h2>
+          <p class="records__intro reveal">Funis de lançamento e de perpétuo desenhados e operados por quem comanda a Aurivida.</p>
+          <dl class="marks">
+            <div class="mark reveal"><dt>seis dígitos em um dia</dt><dd class="gold">6 em 1</dd></div>
+            <div class="mark reveal"><dt>seis dígitos em sete dias</dt><dd class="gold">6 em 7</dd></div>
+            <div class="mark reveal"><dt>sete dígitos em 30 dias</dt><dd class="gold">7 em 30</dd></div>
+            <div class="mark reveal"><dt>oito dígitos em um ano</dt><dd class="gold">8 em 12</dd></div>
+          </dl>
+        </div>
+        <figure class="records__photo reveal">
+          <img src="img/estante.webp" width="1100" height="1956" loading="lazy" alt="Estante do escritório com placas de faturamento e de marcos de vendas, iluminada por LED dourado">
+          <figcaption>A estante de placas, no escritório em Ilhéus.</figcaption>
+        </figure>
+      </div>
+      <div class="facts">
+        <div class="fact reveal"><b class="gold">80 mil+</b><span>clientes nos programas que operamos</span></div>
+        <div class="fact reveal"><b class="gold">850 mil+</b><span>de audiência somada nas marcas sob gestão</span></div>
+        <div class="fact reveal"><b class="gold">Brasil e Canadá</b><span>experts em operação contínua nos dois países</span></div>
+      </div>
     </div>
   </section>
 
-  <section id="capacidades" class="sec paper">
-    <div class="wrap sec__grid">
-      <p class="eyebrow sec__label">O que fazemos</p>
-      <div class="sec__body">
-        <h2 class="reveal">Tudo o que fica entre o anúncio e a venda, feito dentro de casa.</h2>
-        <p class="sec__intro reveal">Uma equipe só responde pelo resultado. Sem repasse entre agência, editor, programador e gestor de tráfego.</p>
-        <ol class="index">
-          <li class="reveal"><b>01</b><h3>Oferta</h3><p>Promessa, mecanismo, preço e esteira definidos antes do primeiro real em mídia.</p></li>
-          <li class="reveal"><b>02</b><h3>Copy e VSL</h3><p>Roteiro de vídeo de vendas, anúncios, e-mails e páginas, testados por hipótese.</p></li>
-          <li class="reveal"><b>03</b><h3>Tráfego pago</h3><p>Meta Ads com lotes de criativos em paralelo e escala por etapas.</p></li>
-          <li class="reveal"><b>04</b><h3>Funis e checkout</h3><p>Páginas, quizzes de diagnóstico, bumps e upsells, em código próprio.</p></li>
-          <li class="reveal"><b>05</b><h3>Tecnologia de entrega</h3><p>Área de membros própria, com liberação automática de acesso e comunicação com a cliente.</p></li>
-          <li class="reveal"><b>06</b><h3>Dados</h3><p>API de Conversões, rastreio de cada etapa e painel diário de custo por venda, ROAS e ticket.</p></li>
+  <!-- quem comanda -->
+  <section class="founder" id="quem-comanda">
+    <div class="wrap founder__grid">
+      <figure class="founder__photo reveal">
+        <img src="img/roberio.webp" width="900" height="900" loading="lazy" alt="Robério Júnior, fundador da Aurivida">
+      </figure>
+      <div>
+        <p class="kicker reveal">Quem comanda</p>
+        <h2 class="reveal">Robério Júnior</h2>
+        <p class="founder__role reveal">Fundador e responsável pela operação</p>
+        <blockquote class="reveal">Da concepção do funil à operação completa, sem terceirizar o que decide o resultado.</blockquote>
+        <p class="body reveal">Analista de sistemas por formação, Robério passou por grandes operações e lançamentos antes de fundar a Aurivida. Com seus funis de lançamento e de perpétuo, já fez seis dígitos em um dia, seis dígitos em sete dias, sete dígitos em 30 dias e oito dígitos em um ano. Hoje comanda a operação de experts no Brasil e no Canadá.</p>
+        <ol class="timeline reveal">
+          <li><b>Formação</b><span>Analista de sistemas</span></li>
+          <li><b>Trajetória</b><span>Grandes operações e lançamentos</span></li>
+          <li><b>Hoje</b><span>Experts no Brasil e no Canadá</span></li>
         </ol>
       </div>
     </div>
   </section>
 
-  <section id="mercados" class="sec">
-    <div class="wrap sec__grid">
-      <p class="eyebrow sec__label">Mercados</p>
-      <div class="sec__body">
-        <h2 class="reveal">Nichos em que a promessa precisa ser provada.</h2>
-        <p class="niches reveal"><span class="n">Saúde e nutrição</span><span class="s">/</span><span class="n">Moda e imagem</span><span class="s">/</span><span class="n">Relacionamentos</span><span class="s">/</span><span class="n">Saúde da mulher</span><span class="s">/</span><span class="n">Saúde digital</span></p>
-        <p class="niches__note reveal">Preservamos a identidade das marcas que operamos.</p>
+  <!-- escritório -->
+  <section class="office" id="escritorio">
+    <div class="office__hero">
+      <img id="officeImg" src="img/sala.webp" width="2400" height="1350" loading="lazy" alt="Sala de trabalho da Aurivida, com mesa, dois monitores e estante com placas iluminadas">
+      <div class="office__cap wrap">
+        <p class="kicker reveal">O escritório</p>
+        <h2 class="reveal">Uma operação de verdade, com endereço.</h2>
+        <p class="reveal">Equipe dentro de casa em Ilhéus, Bahia. Copy, tráfego, edição e tecnologia na mesma sala.</p>
+      </div>
+    </div>
+    <div class="wrap office__pair">
+      <figure class="reveal"><img src="img/equipe.webp" width="1100" height="1956" loading="lazy" alt="Estações de trabalho da equipe, com cadeiras ergonômicas e prateleira iluminada"><figcaption>Sala da equipe</figcaption></figure>
+      <figure class="reveal"><img src="img/mesa.webp" width="1100" height="1375" loading="lazy" alt="Mesa de trabalho com dois monitores e notebook, ao lado da estante iluminada"><figcaption>Sala da direção</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- capacidades -->
+  <section class="caps" id="capacidades">
+    <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker reveal">O que fazemos</p>
+        <h2 class="reveal">Tudo entre o anúncio e a venda, feito dentro de casa.</h2>
+        <p class="reveal">Uma equipe só responde pelo resultado. Sem repasse entre agência, editor, programador e gestor de tráfego.</p>
+      </header>
+      <div class="caps__grid">
+        <article class="cap reveal"><img src="img/cap-oferta.webp" width="1000" height="750" loading="lazy" alt=""><div><b>01</b><h3>Oferta</h3><p>Promessa, mecanismo, preço e esteira definidos antes do primeiro real em mídia.</p></div></article>
+        <article class="cap reveal"><img src="img/cap-vsl.webp" width="1000" height="750" loading="lazy" alt=""><div><b>02</b><h3>Copy e VSL</h3><p>Roteiro de vídeo de vendas, anúncios, e-mails e páginas, testados por hipótese.</p></div></article>
+        <article class="cap reveal"><img src="img/cap-trafego.webp" width="1000" height="750" loading="lazy" alt=""><div><b>03</b><h3>Tráfego pago</h3><p>Meta Ads com lotes de criativos em paralelo e escala por etapas.</p></div></article>
+        <article class="cap reveal"><img src="img/cap-funil.webp" width="1000" height="750" loading="lazy" alt=""><div><b>04</b><h3>Funis e checkout</h3><p>Páginas, quizzes de diagnóstico, bumps e upsells em código próprio.</p></div></article>
+        <article class="cap reveal"><img src="img/cap-entrega.webp" width="1000" height="750" loading="lazy" alt=""><div><b>05</b><h3>Tecnologia de entrega</h3><p>Área de membros própria, com liberação automática de acesso e comunicação.</p></div></article>
+        <article class="cap reveal"><img src="img/cap-dados.webp" width="1000" height="750" loading="lazy" alt=""><div><b>06</b><h3>Dados</h3><p>API de Conversões, rastreio de cada etapa e painel diário de custo por venda e ROAS.</p></div></article>
       </div>
     </div>
   </section>
 
-  <section id="metodo" class="sec paper paper--2">
-    <div class="wrap sec__grid">
-      <p class="eyebrow sec__label">Método</p>
-      <div class="sec__body">
-        <h2 class="reveal">Cada etapa só começa quando a anterior se paga.</h2>
-        <p class="sec__intro reveal">É assim que o investimento cresce sem queimar margem.</p>
-      </div>
-    </div>
+  <!-- método -->
+  <section class="method" id="metodo">
     <div class="wrap">
+      <header class="sec-head">
+        <p class="kicker reveal">Método</p>
+        <h2 class="reveal">Cada etapa só começa quando a anterior se paga.</h2>
+      </header>
       <ol class="steps">
-        <li class="reveal"><b>Etapa 1</b><h3>Oferta</h3><p>Público, promessa e preço ajustados antes de qualquer anúncio.</p></li>
-        <li class="reveal"><b>Etapa 2</b><h3>Criativos</h3><p>Anúncios testados em lote, com corte rápido do que não converte.</p></li>
-        <li class="reveal"><b>Etapa 3</b><h3>Funil</h3><p>VSL, página, checkout e esteira ajustados com o dado de cada etapa.</p></li>
-        <li class="reveal"><b>Etapa 4</b><h3>Escala</h3><p>O orçamento sobe só quando o custo por venda se sustenta.</p></li>
+        <li class="reveal"><h3>Oferta</h3><p>Público, promessa e preço ajustados antes de qualquer anúncio.</p></li>
+        <li class="reveal"><h3>Criativos</h3><p>Anúncios testados em lote, com corte rápido do que não converte.</p></li>
+        <li class="reveal"><h3>Funil</h3><p>VSL, página, checkout e esteira ajustados com o dado de cada etapa.</p></li>
+        <li class="reveal"><h3>Escala</h3><p>O orçamento sobe só quando o custo por venda se sustenta.</p></li>
       </ol>
     </div>
   </section>
 
+  <!-- chamada final -->
   <section class="cta">
     <div class="wrap">
-      <h2 class="reveal">Seu conteúdo já convence. <span>Falta a operação.</span></h2>
-      <div class="cta__row reveal">
-        <p>Conte o seu produto e a sua audiência. Respondemos se faz sentido operarmos juntos.</p>
-        <div>
-          <a class="btn btn--accent" href="https://wa.me/5573991817179" target="_blank" rel="noopener">Fale com a gente
-            <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
-          </a>
-        </div>
-      </div>
+      <p class="kicker reveal">Próximo passo</p>
+      <h2 class="reveal">Seu conteúdo já convence. <span class="gold">Falta a operação.</span></h2>
+      <p class="reveal">Conte o seu produto e a sua audiência. Respondemos se faz sentido operarmos juntos.</p>
+      <a class="btn btn--accent reveal" href="https://wa.me/5573991817179" target="_blank" rel="noopener">Fale com a gente
+        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M2 8h12M9 3l5 5-5 5"/></svg>
+      </a>
     </div>
   </section>
 
@@ -189,17 +267,65 @@
 <script>
 document.getElementById('ano').textContent = new Date().getFullYear();
 (function () {
+  var reduz = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // entrada das peças
   var els = document.querySelectorAll('.reveal');
-  if (!('IntersectionObserver' in window) || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  if (!('IntersectionObserver' in window) || reduz) {
     els.forEach(function (e) { e.classList.add('in'); });
-    return;
+  } else {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+    }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+    els.forEach(function (e, i) { e.style.setProperty('--d', (i % 4) * 70 + 'ms'); io.observe(e); });
   }
-  var io = new IntersectionObserver(function (entries) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
-    });
-  }, { threshold: 0.1, rootMargin: '0px 0px -40px 0px' });
-  els.forEach(function (e, i) { e.style.setProperty('--d', (i % 4) * 60 + 'ms'); io.observe(e); });
+
+  // vídeo: sem movimento para quem pediu menos movimento
+  var v = document.getElementById('heroVideo');
+  if (reduz && v) { v.removeAttribute('autoplay'); v.pause(); }
+
+  var nav = document.getElementById('nav');
+  var player = document.getElementById('player');
+  var steps = document.querySelectorAll('#steps li');
+  var scenes = document.querySelectorAll('.screen__scene');
+  var fill = document.getElementById('fill');
+  var tempo = document.getElementById('tempo');
+  var toast = document.getElementById('toast');
+  var office = document.getElementById('officeImg');
+  var TOTAL = 12 * 60 + 47;
+
+  function mmss(s) { s = Math.round(s); return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+
+  function quadro() {
+    var y = window.scrollY, h = window.innerHeight;
+    nav.classList.toggle('solid', y > h * 0.6);
+
+    if (player && window.innerWidth > 1000) {
+      var r = player.getBoundingClientRect();
+      var p = Math.min(1, Math.max(0, -r.top / (r.height - h)));
+      fill.style.width = (p * 100) + '%';
+      tempo.textContent = mmss(p * TOTAL);
+      var idx = Math.min(3, Math.floor(p * 4));
+      steps.forEach(function (li, i) { li.classList.toggle('on', i === idx); });
+      scenes.forEach(function (s, i) { s.classList.toggle('on', i === idx); });
+      toast.classList.toggle('on', idx >= 2);
+    }
+
+    if (office && !reduz) {
+      var o = office.parentElement.getBoundingClientRect();
+      if (o.bottom > 0 && o.top < h) office.style.transform = 'translateY(' + (-(o.top / h) * 6 - 6) + '%)';
+    }
+  }
+  if (window.innerWidth <= 1000) {
+    if (fill) fill.style.width = '62%';
+    if (tempo) tempo.textContent = '07:54';
+    if (toast) toast.classList.add('on');
+    scenes.forEach(function (s, i) { s.classList.toggle('on', i === 1); });
+  }
+  var pend = false;
+  window.addEventListener('scroll', function () { if (!pend) { pend = true; requestAnimationFrame(function () { pend = false; quadro(); }); } }, { passive: true });
+  window.addEventListener('resize', quadro);
+  quadro();
 })();
 </script>
 </body>
